@@ -1,0 +1,19 @@
+name: CRM quality checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tools/build-workflows.mjs --check
+      - run: node --test tests/*.test.mjs
+      - run: node --check web/app.js
+      - run: node tools/audit.mjs --demo --out output
