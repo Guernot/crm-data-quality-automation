@@ -1,5 +1,11 @@
 # CRM Data Quality & Workflow Automation
 
+> **Portfolio case study** · [View the full portfolio](https://guernot.github.io/#case-crm) · [CRM quality workspace](https://guernot.github.io/crm-data-quality-automation/)
+>
+> **Business challenge:** Pipeline hygiene and accountable remediation  
+> **Demonstration:** Rule-based CRM audit, prioritised findings, local approvals and dry-run workflow templates.  
+> **Synthetic reference:** 636 auditable synthetic records · 16 rules · 228 demo findings
+
 **Revenue Operations · CRM governance · JavaScript / Node.js · REST API · n8n**
 
 An independent, reproducible RevOps portfolio project by Guernot Exantus. It demonstrates an end-to-end daily CRM quality process: inspect a point-in-time dataset, prioritise exceptions, route work to accountable owners, preview digest notifications and simulate controlled corrections.
